@@ -35,10 +35,10 @@ The system uses **Natural Language Processing (NLP)** techniques to analyze uplo
 ## ✨ Features 
 
 * **Resume Analysis**
-Automatically parses uploaded resumes and extracts relevant information.
+  Automatically parses uploaded resumes and extracts relevant information.
 
 * **NLP-Based Skill Extraction**
-Identifies technical and professional skills from resume content.
+  Identifies technical and professional skills from resume content.
 
 * **Job Matching**
 Compares extracted skills with job requirements to identify suitable opportunities.
