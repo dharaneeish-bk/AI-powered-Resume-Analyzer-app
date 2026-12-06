@@ -34,28 +34,28 @@ The system uses **Natural Language Processing (NLP)** techniques to analyze uplo
 <a id="features"></a>
 ## ✨ Features 
 
-🔍 **Resume Analysis**
+* **Resume Analysis**
 Automatically parses uploaded resumes and extracts relevant information.
 
-🧠 **NLP-Based Skill Extraction**
+* **NLP-Based Skill Extraction**
 Identifies technical and professional skills from resume content.
 
-🎯 **Job Matching**
+* **Job Matching**
 Compares extracted skills with job requirements to identify suitable opportunities.
 
-📊 **Relevance Scoring**
+* **Relevance Scoring**
 Calculates compatibility scores between candidate profiles and job requirements.
 
-💡 **Skill Gap Identification**
+* **Skill Gap Identification**
 Highlights missing skills and areas for professional improvement.
 
-💼 **Job Recommendations**
+* **Job Recommendations**
 Suggests suitable job opportunities based on the candidate's skills.
 
-🤖 **AI-Driven Feedback**
+* **AI-Driven Feedback**
 Provides intelligent suggestions for improving resume quality and job readiness.
 
-⚡ **Real-Time Analysis**
+* **Real-Time Analysis**
 Uses REST APIs for seamless communication between the Flutter frontend and FastAPI backend.
 
 ---
@@ -110,12 +110,12 @@ flowchart TD
 <a id="future-scope"></a>
 ## 🎯 Future Scope
 
-* 📄 Advanced ATS compatibility scoring
-* 🌐 Integration with real-time job platforms
-* 🤖 Advanced AI-powered resume suggestions
-* 🗺️ Personalized career roadmaps
-* 📊 Enhanced resume analytics
-* 🧠 Machine learning-based job role prediction
+*  Advanced ATS compatibility scoring
+*  Integration with real-time job platforms
+*  Advanced AI-powered resume suggestions
+*  Personalized career roadmaps
+*  Enhanced resume analytics
+*  Machine learning-based job role prediction
 
 
 ---
