@@ -32,7 +32,7 @@ The system uses **Natural Language Processing (NLP)** techniques to analyze uplo
 
 ---
 <a id="features"></a>
-## ✨ Features 
+##  Features 
 
 * **Resume Analysis**
   Automatically parses uploaded resumes and extracts relevant information.
@@ -60,7 +60,7 @@ Uses REST APIs for seamless communication between the Flutter frontend and FastA
 
 ---
 <a id="how-it-works"></a>
-## 🔄 How It Works
+##  How It Works
 
 The AI Resume Analyzer follows an end-to-end processing pipeline that transforms an uploaded resume into personalized job recommendations and actionable feedback.
 
@@ -81,7 +81,7 @@ flowchart TD
 ```
 ---
 <a id="tech-stack"></a>
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Technology | Purpose                             |
 | ---------- | ----------------------------------- |
@@ -94,7 +94,7 @@ flowchart TD
 
 ---
 <a id="application-preview"></a>
-## 📱 Application Preview
+##  Application Preview
 
 <img width="293" height="485" alt="image" src="https://github.com/user-attachments/assets/798d1315-236c-46d4-95be-f2cc3ca90385" />
 <img width="293" height="485" alt="image" src="https://github.com/user-attachments/assets/64f2a1cd-4ea3-430e-b59f-0b751d3d43fc" />
@@ -108,7 +108,7 @@ flowchart TD
 ---
 
 <a id="future-scope"></a>
-## 🎯 Future Scope
+##  Future Scope
 
 *  Advanced ATS compatibility scoring
 *  Integration with real-time job platforms
