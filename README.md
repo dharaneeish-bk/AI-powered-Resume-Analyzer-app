@@ -24,7 +24,7 @@ An AI-powered full-stack application that analyzes resumes, extracts skills, mat
 
 ---
 
-## 📌 About the Project
+##  About the Project
 
 **AI Resume Analyzer** is a full-stack application designed to simplify resume evaluation and job matching.
 
